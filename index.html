@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Voice Chat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+  <header class="header">
+    <h1>🧠 AI Voice Chat</h1>
+    <p>Talk or type — your assistant listens</p>
+  </header>
+
+  <main id="chat-box" class="chat-box"></main>
+
+  <footer class="input-bar">
+    <select id="language">
+      <option value="en">English</option>
+      <option value="hi">Hindi</option>
+      <option value="te">Telugu</option>
+      <option value="ta">Tamil</option>
+      <option value="kn">Kannada</option>
+      <option value="ml">Malayalam</option>
+      <option value="mr">Marathi</option>
+    </select>
+
+    <input id="textInput" placeholder="Type your message…" />
+    <button onclick="sendText()">Send</button>
+    <button id="recordBtn" class="mic">🎤</button>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
